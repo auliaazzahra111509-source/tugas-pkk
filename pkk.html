@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Skin — Kulit Sehat, Hidup Lebih Bersinar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff9fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f8c8dc, #f0e1e8);
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            color: #8b3a62;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1em;
+            color: #666;
+        }
+
+        nav {
+            background-color: #8b3a62;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 12px 18px;
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            background-color: #a04875;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #8b3a62;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f8c8dc;
+        }
+
+        .beranda {
+            text-align: center;
+        }
+
+        .beranda img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        .beranda p {
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 0 auto;
+            color: #555;
+        }
+
+        .tagline {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #8b3a62;
+            margin-top: 20px;
+        }
+
+        .tentang-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .tentang-box img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .info-row {
+            margin-bottom: 12px;
+        }
+
+        .info-row strong {
+            color: #8b3a62;
+            display: inline-block;
+            min-width: 140px;
+        }
+
+        .keunggulan {
+            margin-top: 20px;
+        }
+
+        .keunggulan ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .keunggulan li {
+            padding: 5px 0;
+        }
+
+        .produk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .produk-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .produk-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .produk-info {
+            padding: 20px;
+        }
+
+        .produk-info h3 {
+            color: #8b3a62;
+            margin-bottom: 10px;
+        }
+
+        .produk-info p.deskripsi {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 12px;
+        }
+
+        .produk-info p.harga {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        .kontak-box {
+            background-color: #fef4f8;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .kontak-box p {
+            margin: 10px 0;
+            font-size: 1em;
+        }
+
+        .btn-wa {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+
+        .btn-wa:hover {
+            background-color: #1ebe57;
+        }
+
+        footer {
+            background-color: #8b3a62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ Glow Skin ✨</h1>
+        <p>Kulit Sehat, Hidup Lebih Bersinar</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kontak">Kontak & Pemesanan</a></li>
+        </ul>
+    </nav>
+
+    <section id="beranda" class="beranda">
+        <h2>Selamat Datang di Glow Skin</h2>
+        <img src="https://images.unsplash.com/photo-1611930022073-b7a5ba61f1c2?w=500" alt="Glow Skin Beranda">
+        <p>
+            Kami adalah UMKM lokal yang menyediakan produk perawatan kulit berkualitas tinggi dengan harga terjangkau.
+            Semua produk kami aman digunakan, terdaftar BPOM, dan diformulasikan khusus untuk jenis kulit orang Indonesia.
+        </p>
+        <p class="tagline">🌸 Bersinar Sehat Tanpa Mahal 🌸</p>
+    </section>
+
+    <section id="tentang">
+        <h2>Tentang Kami</h2>
+        <div class="tentang-box">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Tentang Glow Skin">
+            
+            <div class="info-row">
+                <strong>Nama Usaha:</strong> Glow Skin
+            </div>
+            <div class="info-row">
+                <strong>Slogan:</strong> Kulit Sehat, Hidup Lebih Bersinar
+            </div>
+            <div class="info-row">
+                <strong>Alamat:</strong> Jl. Melati No. 12, Kec. Karawang Barat, Kab. Karawang, Jawa Barat
+            </div>
+            <div class="info-row">
+                <strong>Jam Operasional:</strong> Senin – Sabtu, 08.00 – 17.00 WIB
+            </div>
+
+            <div class="keunggulan">
+                <strong>Keunggulan Kami:</strong>
+                <ul>
+                    <li>✅ Produk terdaftar BPOM</li>
+                    <li>✅ Harga terjangkau</li>
+                    <li>✅ Bahan berkualitas</li>
+                    <li>✅ Cocok untuk semua jenis kulit</li>
+                </ul>
+            </div>
+            
+            <div class="keunggulan">
+                <strong>Target Pelanggan:</strong> Remaja hingga dewasa yang peduli kesehatan kulit
+            </div>
+        </div>
+    </section>
+
+    <section id="produk">
+        <h2>Katalog Produk</h2>
+        <div class="produk-grid">
+            
+            <div class="produk-card">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400" alt="Hydrating Serum">
+                <div class="produk-info">
+                    <h3>💧 Hydrating Serum</h3>
+                    <p class="deskripsi">Serum pelembap yang mengunci kelembapan kulit seharian, membuat kulit lembut dan kenyal.</p>
+                    <p class="harga">Rp 45.000</p>
+                </div>
+            </div>
+
+            <div class="produk-card">
+                <img src="https://images.unsplash.com/photo-1631730487741-04767528b49c?w=400" alt="Brightening Moisturizer">
+                <div class="produk-info">
+                    <h3>✨ Brightening Moisturizer</h3>
+                    <p class="deskripsi">Pelembap mencerahkan kulit kusam, mengandung Vitamin C dan Niacinamide.</p>
+                    <p class="harga">Rp 55.000</p>
+                </div>
+            </div>
+
+            <div class="produk-card">
+                <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400" alt="Gentle Facial Wash">
+                <div class="produk-info">
+                    <h3>🧼 Gentle Facial Wash</h3>
+                    <p class="deskripsi">Sabun cuci muka lembut, membersihkan kotoran tanpa membuat kulit kering. Cocok untuk kulit sensitif.</p>
+                    <p class="harga">Rp 35.000</p>
+                </div>
+            </div>
+
+            <div class="produk-card">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="Nutri Glow Toner">
+                <div class="produk-info">
+                    <h3>🌸 Nutri Glow Toner</h3>
+                    <p class="deskripsi">Toner penyeimbang pH kulit, menyegarkan dan menenangkan kulit setelah dibersihkan.</p>
+                    <p class="harga">Rp 40.000</p>
+                </div>
+            </div>
+
+            <div class="produk-card">
+                <img src="https://images.unsplash.com/photo-1583209814683-6b220024d9d3?w=400" alt="Sun Protection SPF 30">
+                <div class="produk-info">
+                    <h3>☀️ Sun Protection SPF 30</h3>
+                    <p class="deskripsi">Melindungi kulit dari sinar UV A dan UV B. Ringan, tidak lengket, aman dipakai setiap hari.</p>
+                    <p class="harga">Rp 50.000</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak & Pemesanan</h2>
+        <div class="kontak-box">
+            <p><strong>📍 Alamat:</strong> Jl. Melati No. 12, Kec. Karawang Barat, Kab. Karawang, Jawa Barat</p>
+            <p><strong>🕐 Jam Buka:</strong> Senin – Sabtu, 08.00 – 17.00 WIB</p>
+            <p><strong>📞 WhatsApp:</strong> 08xx-xxxx-xxxx</p>
+            
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn-wa">
+                💬 Pesan via WhatsApp
+            </a>
+            <p style="margin-top:15px; font-size:0.9em; color:#777;">Klik tombol di atas untuk langsung menghubungi kami!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Glow Skin — Website Promosi UMKM</p>
+        <p>Dibuat untuk Tugas PKK Kelas XI TKJ</p>
+    </footer>
